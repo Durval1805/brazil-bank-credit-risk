@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT/"data"/"raw"
 PROCESSED = ROOT/"data"/"processed"
 FIGURES = ROOT / "figures"
-RESULTS = ROOT / "figures"
+RESULTS = ROOT / "results"
 
 #What the models predict (the two targets)
 TARGET = "y_next"       # high-risk share next quarter
