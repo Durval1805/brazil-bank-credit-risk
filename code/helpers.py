@@ -2,7 +2,7 @@
 helpers.py - small tools shared by several notebooks
 (course rule 4.9: code used in more than one place lives in one file and is imported).
 
-Attribution: drafted with Claude (Anthropic); typed and commented by me.
+Attribution: drafted with Claude (Anthropic); adapted and commented by me.
 """
 
 
