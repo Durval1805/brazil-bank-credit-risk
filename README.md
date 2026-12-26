@@ -37,8 +37,8 @@ No resources beyond a normal laptop or the course's Nuvolos workspace are needed
 - `data/processed/` – the clean table and the sample-construction tables
 - `results/` – all forecasts and error tables from `03_model.ipynb`
 - `figures/` – the tables (`.tex`) and figures (`.png`) used in the paper
-- `paper.pdf` – the paper (to be added)
-- Video: link to be added
+- `Reis_Durval_BCBs_Paper.pdf` – the paper
+- `video.mp4` – the video presentation
 
 ## Use of AI
 Claude (Anthropic) helped draft code and explained methods; I adapted, ran and checked every step.
